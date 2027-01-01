@@ -1,0 +1,167 @@
+/* AI Styling Lab — visual system that inherits the GenFashionAI theme (dark + light) */
+.lab-surface {
+  --lab-bg: hsl(var(--background));
+  --lab-panel: hsl(var(--card));
+  --lab-panel-2: hsl(var(--secondary));
+  --lab-line: hsl(var(--border));
+  --lab-line-strong: hsl(var(--border));
+  --lab-text: hsl(var(--foreground));
+  --lab-muted: hsl(var(--muted-foreground));
+  --lab-accent: hsl(var(--primary));
+  --lab-accent-2: #6366f1;
+  --lab-chip: hsl(var(--primary) / 0.12);
+  background:
+    radial-gradient(1100px 520px at 80% -10%, hsl(var(--primary) / 0.14), transparent 62%),
+    radial-gradient(760px 420px at 4% 10%, rgba(99, 102, 241, 0.09), transparent 60%),
+    var(--lab-bg);
+  color: var(--lab-text);
+  font-family: var(--font-sans);
+
+  /* Hero artwork palette (dark) */
+  --lab-art-top-1: #b9c4ff;
+  --lab-art-top-2: #5f74ff;
+  --lab-art-left-1: #2a3390;
+  --lab-art-left-2: #141a4d;
+  --lab-art-right-1: #3949c4;
+  --lab-art-right-2: #1b2160;
+  --lab-art-orb-1: #9fb0ff;
+  --lab-art-orb-2: #5f74ff;
+  --lab-art-orb-3: #2a2f8f;
+  --lab-art-edge: rgba(160, 175, 255, 0.45);
+  --lab-art-glow: rgba(95, 116, 255, 0.35);
+  --lab-art-glow-strong: #7c8cff;
+  --lab-art-shadow: rgba(95, 116, 255, 0.35);
+  --lab-art-dot: #9fb0ff;
+}
+
+html.light .lab-surface {
+  --lab-art-top-1: #c4b5fd;
+  --lab-art-top-2: #7c3aed;
+  --lab-art-left-1: #6d28d9;
+  --lab-art-left-2: #4c1d95;
+  --lab-art-right-1: #8b5cf6;
+  --lab-art-right-2: #5b21b6;
+  --lab-art-orb-1: #ddd6fe;
+  --lab-art-orb-2: #8b5cf6;
+  --lab-art-orb-3: #5b21b6;
+  --lab-art-edge: rgba(124, 58, 237, 0.4);
+  --lab-art-glow: rgba(124, 58, 237, 0.16);
+  --lab-art-glow-strong: #a78bfa;
+  --lab-art-shadow: rgba(124, 58, 237, 0.22);
+  --lab-art-dot: #7c3aed;
+}
+
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--lab-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--lab-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.lab-panel {
+  border: 1px solid var(--lab-line);
+  background: var(--lab-panel);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px hsl(var(--foreground) / 0.04);
+}
+
+.lab-panel-flat {
+  border: 1px solid var(--lab-line);
+  background: var(--lab-panel);
+  border-radius: 0.75rem;
+}
+
+.lab-kicker {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lab-accent);
+}
+
+.lab-mono {
+  font-family: var(--font-sans);
+}
+
+.lab-muted { color: var(--lab-muted); }
+.lab-accent { color: var(--lab-accent); }
+.lab-hairline { border-color: var(--lab-line); }
+
+.lab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.7rem 1.15rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+  cursor: pointer;
+}
+.lab-btn:hover { transform: translateY(-1px); }
+.lab-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.lab-btn-primary {
+  background: linear-gradient(135deg, #9333ea, #4f46e5);
+  color: #ffffff;
+  box-shadow: 0 10px 24px -12px rgba(147, 51, 234, 0.65);
+}
+.lab-btn-primary:hover { background: linear-gradient(135deg, #a855f7, #6366f1); }
+.lab-btn-ghost {
+  border: 1px solid var(--lab-line-strong);
+  background: transparent;
+  color: var(--lab-text);
+}
+.lab-btn-ghost:hover { background: var(--lab-panel-2); }
+
+.lab-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid var(--lab-line-strong);
+  background: var(--lab-bg);
+  color: var(--lab-text);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  outline: none;
+}
+.lab-input::placeholder { color: var(--lab-muted); opacity: 0.85; }
+.lab-input:focus { border-color: var(--lab-accent); box-shadow: 0 0 0 3px hsl(var(--primary) / 0.2); }
+.lab-input option { background: var(--lab-panel); color: var(--lab-text); }
+
+.lab-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  border: 1px solid var(--lab-line-strong);
+  background: transparent;
+  color: var(--lab-muted);
+  padding: 0.35rem 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+.lab-chip:hover { color: var(--lab-text); border-color: var(--lab-accent); }
+.lab-chip[data-active="true"] {
+  background: var(--lab-chip);
+  border-color: var(--lab-accent);
+  color: var(--lab-text);
+}
+
+.lab-swatch {
+  border-radius: 0.75rem;
+  border: 1px solid var(--lab-line-strong);
+  overflow: hidden;
+}
+
+.lab-shimmer {
+  background: linear-gradient(90deg, var(--lab-panel-2) 0%, color-mix(in srgb, var(--lab-panel-2) 60%, var(--lab-accent)) 50%, var(--lab-panel-2) 100%);
+  background-size: 200% 100%;
+  animation: lab-shimmer 1.4s linear infinite;
+}
+@keyframes lab-shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}

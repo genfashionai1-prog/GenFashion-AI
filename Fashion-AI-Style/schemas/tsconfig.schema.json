@@ -1,0 +1,488 @@
+{
+  "title": "Local TypeScript configuration schema",
+  "description": "Editor assistance generated from the installed TypeScript compiler options.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "extends": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "compilerOptions": {
+      "type": "object",
+      "properties": {
+        "help": {
+          "type": "boolean"
+        },
+        "watch": {
+          "type": "boolean"
+        },
+        "preserveWatchOutput": {
+          "type": "boolean"
+        },
+        "listFiles": {
+          "type": "boolean"
+        },
+        "explainFiles": {
+          "type": "boolean"
+        },
+        "listEmittedFiles": {
+          "type": "boolean"
+        },
+        "pretty": {
+          "type": "boolean"
+        },
+        "traceResolution": {
+          "type": "boolean"
+        },
+        "diagnostics": {
+          "type": "boolean"
+        },
+        "extendedDiagnostics": {
+          "type": "boolean"
+        },
+        "generateCpuProfile": {
+          "type": "string"
+        },
+        "generateTrace": {
+          "type": "string"
+        },
+        "incremental": {
+          "type": "boolean"
+        },
+        "declaration": {
+          "type": "boolean"
+        },
+        "declarationMap": {
+          "type": "boolean"
+        },
+        "emitDeclarationOnly": {
+          "type": "boolean"
+        },
+        "sourceMap": {
+          "type": "boolean"
+        },
+        "inlineSourceMap": {
+          "type": "boolean"
+        },
+        "noCheck": {
+          "type": "boolean"
+        },
+        "noEmit": {
+          "type": "boolean"
+        },
+        "assumeChangesOnlyAffectDirectDependencies": {
+          "type": "boolean"
+        },
+        "locale": {
+          "type": "string"
+        },
+        "all": {
+          "type": "boolean"
+        },
+        "version": {
+          "type": "boolean"
+        },
+        "init": {
+          "type": "boolean"
+        },
+        "project": {
+          "type": "string"
+        },
+        "build": {
+          "type": "boolean"
+        },
+        "showConfig": {
+          "type": "boolean"
+        },
+        "listFilesOnly": {
+          "type": "boolean"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^(?:[eE][sS]3|[eE][sS]5|[eE][sS]6|[eE][sS]2015|[eE][sS]2016|[eE][sS]2017|[eE][sS]2018|[eE][sS]2019|[eE][sS]2020|[eE][sS]2021|[eE][sS]2022|[eE][sS]2023|[eE][sS][nN][eE][xX][tT])$"
+        },
+        "module": {
+          "type": "string",
+          "pattern": "^(?:[nN][oO][nN][eE]|[cC][oO][mM][mM][oO][nN][jJ][sS]|[aA][mM][dD]|[sS][yY][sS][tT][eE][mM]|[uU][mM][dD]|[eE][sS]6|[eE][sS]2015|[eE][sS]2020|[eE][sS]2022|[eE][sS][nN][eE][xX][tT]|[nN][oO][dD][eE]16|[nN][oO][dD][eE][nN][eE][xX][tT]|[pP][rR][eE][sS][eE][rR][vV][eE])$"
+        },
+        "lib": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:[eE][sS]5|[eE][sS]6|[eE][sS]2015|[eE][sS]7|[eE][sS]2016|[eE][sS]2017|[eE][sS]2018|[eE][sS]2019|[eE][sS]2020|[eE][sS]2021|[eE][sS]2022|[eE][sS]2023|[eE][sS][nN][eE][xX][tT]|[dD][oO][mM]|[dD][oO][mM]\\.[iI][tT][eE][rR][aA][bB][lL][eE]|[dD][oO][mM]\\.[aA][sS][yY][nN][cC][iI][tT][eE][rR][aA][bB][lL][eE]|[wW][eE][bB][wW][oO][rR][kK][eE][rR]|[wW][eE][bB][wW][oO][rR][kK][eE][rR]\\.[iI][mM][pP][oO][rR][tT][sS][cC][rR][iI][pP][tT][sS]|[wW][eE][bB][wW][oO][rR][kK][eE][rR]\\.[iI][tT][eE][rR][aA][bB][lL][eE]|[wW][eE][bB][wW][oO][rR][kK][eE][rR]\\.[aA][sS][yY][nN][cC][iI][tT][eE][rR][aA][bB][lL][eE]|[sS][cC][rR][iI][pP][tT][hH][oO][sS][tT]|[eE][sS]2015\\.[cC][oO][rR][eE]|[eE][sS]2015\\.[cC][oO][lL][lL][eE][cC][tT][iI][oO][nN]|[eE][sS]2015\\.[gG][eE][nN][eE][rR][aA][tT][oO][rR]|[eE][sS]2015\\.[iI][tT][eE][rR][aA][bB][lL][eE]|[eE][sS]2015\\.[pP][rR][oO][mM][iI][sS][eE]|[eE][sS]2015\\.[pP][rR][oO][xX][yY]|[eE][sS]2015\\.[rR][eE][fF][lL][eE][cC][tT]|[eE][sS]2015\\.[sS][yY][mM][bB][oO][lL]|[eE][sS]2015\\.[sS][yY][mM][bB][oO][lL]\\.[wW][eE][lL][lL][kK][nN][oO][wW][nN]|[eE][sS]2016\\.[aA][rR][rR][aA][yY]\\.[iI][nN][cC][lL][uU][dD][eE]|[eE][sS]2016\\.[iI][nN][tT][lL]|[eE][sS]2017\\.[dD][aA][tT][eE]|[eE][sS]2017\\.[oO][bB][jJ][eE][cC][tT]|[eE][sS]2017\\.[sS][hH][aA][rR][eE][dD][mM][eE][mM][oO][rR][yY]|[eE][sS]2017\\.[sS][tT][rR][iI][nN][gG]|[eE][sS]2017\\.[iI][nN][tT][lL]|[eE][sS]2017\\.[tT][yY][pP][eE][dD][aA][rR][rR][aA][yY][sS]|[eE][sS]2018\\.[aA][sS][yY][nN][cC][gG][eE][nN][eE][rR][aA][tT][oO][rR]|[eE][sS]2018\\.[aA][sS][yY][nN][cC][iI][tT][eE][rR][aA][bB][lL][eE]|[eE][sS]2018\\.[iI][nN][tT][lL]|[eE][sS]2018\\.[pP][rR][oO][mM][iI][sS][eE]|[eE][sS]2018\\.[rR][eE][gG][eE][xX][pP]|[eE][sS]2019\\.[aA][rR][rR][aA][yY]|[eE][sS]2019\\.[oO][bB][jJ][eE][cC][tT]|[eE][sS]2019\\.[sS][tT][rR][iI][nN][gG]|[eE][sS]2019\\.[sS][yY][mM][bB][oO][lL]|[eE][sS]2019\\.[iI][nN][tT][lL]|[eE][sS]2020\\.[bB][iI][gG][iI][nN][tT]|[eE][sS]2020\\.[dD][aA][tT][eE]|[eE][sS]2020\\.[pP][rR][oO][mM][iI][sS][eE]|[eE][sS]2020\\.[sS][hH][aA][rR][eE][dD][mM][eE][mM][oO][rR][yY]|[eE][sS]2020\\.[sS][tT][rR][iI][nN][gG]|[eE][sS]2020\\.[sS][yY][mM][bB][oO][lL]\\.[wW][eE][lL][lL][kK][nN][oO][wW][nN]|[eE][sS]2020\\.[iI][nN][tT][lL]|[eE][sS]2020\\.[nN][uU][mM][bB][eE][rR]|[eE][sS]2021\\.[pP][rR][oO][mM][iI][sS][eE]|[eE][sS]2021\\.[sS][tT][rR][iI][nN][gG]|[eE][sS]2021\\.[wW][eE][aA][kK][rR][eE][fF]|[eE][sS]2021\\.[iI][nN][tT][lL]|[eE][sS]2022\\.[aA][rR][rR][aA][yY]|[eE][sS]2022\\.[eE][rR][rR][oO][rR]|[eE][sS]2022\\.[iI][nN][tT][lL]|[eE][sS]2022\\.[oO][bB][jJ][eE][cC][tT]|[eE][sS]2022\\.[sS][hH][aA][rR][eE][dD][mM][eE][mM][oO][rR][yY]|[eE][sS]2022\\.[sS][tT][rR][iI][nN][gG]|[eE][sS]2022\\.[rR][eE][gG][eE][xX][pP]|[eE][sS]2023\\.[aA][rR][rR][aA][yY]|[eE][sS]2023\\.[cC][oO][lL][lL][eE][cC][tT][iI][oO][nN]|[eE][sS]2023\\.[iI][nN][tT][lL]|[eE][sS][nN][eE][xX][tT]\\.[aA][rR][rR][aA][yY]|[eE][sS][nN][eE][xX][tT]\\.[cC][oO][lL][lL][eE][cC][tT][iI][oO][nN]|[eE][sS][nN][eE][xX][tT]\\.[sS][yY][mM][bB][oO][lL]|[eE][sS][nN][eE][xX][tT]\\.[aA][sS][yY][nN][cC][iI][tT][eE][rR][aA][bB][lL][eE]|[eE][sS][nN][eE][xX][tT]\\.[iI][nN][tT][lL]|[eE][sS][nN][eE][xX][tT]\\.[dD][iI][sS][pP][oO][sS][aA][bB][lL][eE]|[eE][sS][nN][eE][xX][tT]\\.[bB][iI][gG][iI][nN][tT]|[eE][sS][nN][eE][xX][tT]\\.[sS][tT][rR][iI][nN][gG]|[eE][sS][nN][eE][xX][tT]\\.[pP][rR][oO][mM][iI][sS][eE]|[eE][sS][nN][eE][xX][tT]\\.[wW][eE][aA][kK][rR][eE][fF]|[eE][sS][nN][eE][xX][tT]\\.[dD][eE][cC][oO][rR][aA][tT][oO][rR][sS]|[eE][sS][nN][eE][xX][tT]\\.[oO][bB][jJ][eE][cC][tT]|[eE][sS][nN][eE][xX][tT]\\.[rR][eE][gG][eE][xX][pP]|[eE][sS][nN][eE][xX][tT]\\.[iI][tT][eE][rR][aA][tT][oO][rR]|[dD][eE][cC][oO][rR][aA][tT][oO][rR][sS]|[dD][eE][cC][oO][rR][aA][tT][oO][rR][sS]\\.[lL][eE][gG][aA][cC][yY])$"
+          }
+        },
+        "allowJs": {
+          "type": "boolean"
+        },
+        "checkJs": {
+          "type": "boolean"
+        },
+        "jsx": {
+          "type": "string",
+          "pattern": "^(?:[pP][rR][eE][sS][eE][rR][vV][eE]|[rR][eE][aA][cC][tT]-[nN][aA][tT][iI][vV][eE]|[rR][eE][aA][cC][tT]|[rR][eE][aA][cC][tT]-[jJ][sS][xX]|[rR][eE][aA][cC][tT]-[jJ][sS][xX][dD][eE][vV])$"
+        },
+        "outFile": {
+          "type": "string"
+        },
+        "outDir": {
+          "type": "string"
+        },
+        "rootDir": {
+          "type": "string"
+        },
+        "composite": {
+          "type": "boolean"
+        },
+        "tsBuildInfoFile": {
+          "type": "string"
+        },
+        "removeComments": {
+          "type": "boolean"
+        },
+        "importHelpers": {
+          "type": "boolean"
+        },
+        "importsNotUsedAsValues": {
+          "type": "string",
+          "pattern": "^(?:[rR][eE][mM][oO][vV][eE]|[pP][rR][eE][sS][eE][rR][vV][eE]|[eE][rR][rR][oO][rR])$"
+        },
+        "downlevelIteration": {
+          "type": "boolean"
+        },
+        "isolatedModules": {
+          "type": "boolean"
+        },
+        "verbatimModuleSyntax": {
+          "type": "boolean"
+        },
+        "isolatedDeclarations": {
+          "type": "boolean"
+        },
+        "strict": {
+          "type": "boolean"
+        },
+        "noImplicitAny": {
+          "type": "boolean"
+        },
+        "strictNullChecks": {
+          "type": "boolean"
+        },
+        "strictFunctionTypes": {
+          "type": "boolean"
+        },
+        "strictBindCallApply": {
+          "type": "boolean"
+        },
+        "strictPropertyInitialization": {
+          "type": "boolean"
+        },
+        "strictBuiltinIteratorReturn": {
+          "type": "boolean"
+        },
+        "noImplicitThis": {
+          "type": "boolean"
+        },
+        "useUnknownInCatchVariables": {
+          "type": "boolean"
+        },
+        "alwaysStrict": {
+          "type": "boolean"
+        },
+        "noUnusedLocals": {
+          "type": "boolean"
+        },
+        "noUnusedParameters": {
+          "type": "boolean"
+        },
+        "exactOptionalPropertyTypes": {
+          "type": "boolean"
+        },
+        "noImplicitReturns": {
+          "type": "boolean"
+        },
+        "noFallthroughCasesInSwitch": {
+          "type": "boolean"
+        },
+        "noUncheckedIndexedAccess": {
+          "type": "boolean"
+        },
+        "noImplicitOverride": {
+          "type": "boolean"
+        },
+        "noPropertyAccessFromIndexSignature": {
+          "type": "boolean"
+        },
+        "moduleResolution": {
+          "type": "string",
+          "pattern": "^(?:[nN][oO][dD][eE]10|[nN][oO][dD][eE]|[cC][lL][aA][sS][sS][iI][cC]|[nN][oO][dD][eE]16|[nN][oO][dD][eE][nN][eE][xX][tT]|[bB][uU][nN][dD][lL][eE][rR])$"
+        },
+        "baseUrl": {
+          "type": "string"
+        },
+        "paths": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "rootDirs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "typeRoots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowSyntheticDefaultImports": {
+          "type": "boolean"
+        },
+        "esModuleInterop": {
+          "type": "boolean"
+        },
+        "preserveSymlinks": {
+          "type": "boolean"
+        },
+        "allowUmdGlobalAccess": {
+          "type": "boolean"
+        },
+        "moduleSuffixes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "allowImportingTsExtensions": {
+          "type": "boolean"
+        },
+        "resolvePackageJsonExports": {
+          "type": "boolean"
+        },
+        "resolvePackageJsonImports": {
+          "type": "boolean"
+        },
+        "customConditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "noUncheckedSideEffectImports": {
+          "type": "boolean"
+        },
+        "sourceRoot": {
+          "type": "string"
+        },
+        "mapRoot": {
+          "type": "string"
+        },
+        "inlineSources": {
+          "type": "boolean"
+        },
+        "experimentalDecorators": {
+          "type": "boolean"
+        },
+        "emitDecoratorMetadata": {
+          "type": "boolean"
+        },
+        "jsxFactory": {
+          "type": "string"
+        },
+        "jsxFragmentFactory": {
+          "type": "string"
+        },
+        "jsxImportSource": {
+          "type": "string"
+        },
+        "resolveJsonModule": {
+          "type": "boolean"
+        },
+        "allowArbitraryExtensions": {
+          "type": "boolean"
+        },
+        "out": {
+          "type": "string"
+        },
+        "reactNamespace": {
+          "type": "string"
+        },
+        "skipDefaultLibCheck": {
+          "type": "boolean"
+        },
+        "charset": {
+          "type": "string"
+        },
+        "emitBOM": {
+          "type": "boolean"
+        },
+        "newLine": {
+          "type": "string",
+          "pattern": "^(?:[cC][rR][lL][fF]|[lL][fF])$"
+        },
+        "noErrorTruncation": {
+          "type": "boolean"
+        },
+        "noLib": {
+          "type": "boolean"
+        },
+        "noResolve": {
+          "type": "boolean"
+        },
+        "stripInternal": {
+          "type": "boolean"
+        },
+        "disableSizeLimit": {
+          "type": "boolean"
+        },
+        "disableSourceOfProjectReferenceRedirect": {
+          "type": "boolean"
+        },
+        "disableSolutionSearching": {
+          "type": "boolean"
+        },
+        "disableReferencedProjectLoad": {
+          "type": "boolean"
+        },
+        "noImplicitUseStrict": {
+          "type": "boolean"
+        },
+        "noEmitHelpers": {
+          "type": "boolean"
+        },
+        "noEmitOnError": {
+          "type": "boolean"
+        },
+        "preserveConstEnums": {
+          "type": "boolean"
+        },
+        "declarationDir": {
+          "type": "string"
+        },
+        "skipLibCheck": {
+          "type": "boolean"
+        },
+        "allowUnusedLabels": {
+          "type": "boolean"
+        },
+        "allowUnreachableCode": {
+          "type": "boolean"
+        },
+        "suppressExcessPropertyErrors": {
+          "type": "boolean"
+        },
+        "suppressImplicitAnyIndexErrors": {
+          "type": "boolean"
+        },
+        "forceConsistentCasingInFileNames": {
+          "type": "boolean"
+        },
+        "maxNodeModuleJsDepth": {
+          "type": "number"
+        },
+        "noStrictGenericChecks": {
+          "type": "boolean"
+        },
+        "useDefineForClassFields": {
+          "type": "boolean"
+        },
+        "preserveValueImports": {
+          "type": "boolean"
+        },
+        "keyofStringsOnly": {
+          "type": "boolean"
+        },
+        "plugins": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "moduleDetection": {
+          "type": "string",
+          "pattern": "^(?:[aA][uU][tT][oO]|[lL][eE][gG][aA][cC][yY]|[fF][oO][rR][cC][eE])$"
+        },
+        "ignoreDeprecations": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "include": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "exclude": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "prepend": {
+            "type": "boolean"
+          },
+          "circular": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "compileOnSave": {
+      "type": "boolean"
+    },
+    "typeAcquisition": {
+      "type": "object"
+    },
+    "watchOptions": {
+      "type": "object"
+    },
+    "buildOptions": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}
